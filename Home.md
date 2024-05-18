@@ -6,45 +6,45 @@ Entities spawn in specific biomes or climates as follows:
 
 Dodo - HP 12, Speed 0.2, Armor 0, Knockback 0, Damage 0. (Not Rideable/Breedable)
 Drops: Raw Primal Meat, Feathers
-Spawns in: Plains, 
+Spawns in: Plains, Badlands, Beach, Desert, Savanna, Sparse Jungle, River
 
-Compy - 
+Compy - HP 12, Speed 0.3, Armor 0, Knockback 0.5, Damage 2. (Not Rideable/Breedable)
 Drops: Raw Primal Meat, Leather
-Spawns in: Plains, 
+Spawns in: Badlands, Beach, Desert, Savanna, Forests, Jungle, River
 
-Dimorph - 
+Dimorph - HP 12, Speed 0.2, Armor 0, Knockback 0.3, Damage 4. (Not Rideable/Breedable)
 Drops: Raw Primal Meat, Leather
-Spawns in: Plains, 
+Spawns in: Badlands, Beach, Desert, Savanna, Forests, Jungle, River
 
-Trilobite - 
+Trilobite - HP 8, Speed 0.15, Armor 3, Knockback 0, Damage 1. (Not Rideable/Breedable)
 Drops: Raw Primal Meat
-Spawns in: Beach, River, Water's Edge
+Spawns in: Beach, River, and Oceans by Water's Edge
 
-Ankylo - 
+Ankylo - HP 60, Speed 0.2, Armor 8, Knockback 8, Damage 10. (Rideable/Breedable)
 Drops: Raw Primal Meat, Leather
-Spawns in: Plains, 
+Spawns in: Plains, Badlands, Beach, Desert, Savanna, Forests, Sparse Jungle, River
 
-Cerato - 
+Cerato - HP 40, Speed 0.3, Armor 2, Knockback 2, Damage 6. (Rideable/Breedable)
 Drops: Raw Primal Meat, Leather
-Spawns in: Plains, 
+Spawns in: Badlands, Beach, Desert, Savanna, River
 
-Megalania - 
+Megalania - HP 50, Speed 0.2, Armor 2, Knockback 1, Damage 4, applies wither. (Rideable/Breedable)
 Drops: Raw Primal Meat, Leather
-Spawns in: Plains, 
+Spawns in: Swamps, Jungles, Dark Forest, Lush Cave, Dripstone Cave, River
 
-Bronto - 
+Bronto - HP 100, Speed 0.15, Armor 5, Knockback 8, Damage 12. (Rideable/Breedable)
 Drops: Raw Primal Meat, Leather
-Spawns in: Plains, 
+Spawns in: Plains, Badlands, Savanna, Swamp, Forests, Old Growths, Taiga, Cherry
 
-Trex - 
+Trex - HP 80, Speed 0.3, Armor 5, Knockback 6, Damage 10. (Rideable/Breedable)
 Drops: Raw Primal Meat, Leather
-Spawns in: Plains, 
+Spawns in: Badlands, Beach, Desert, Savanna, River
 
-Piranha -
+Piranha - HP 12, Speed 1.5, Armor 0, Knockback 0, Damage 2. (Not Rideable/Breedable)
 Drops: Raw Megapiranha
 Spawns in: Freshwater
 
-Coel -
+Coel - HP 8, Speed 0.45, Armor 0, Knockback 0, Damage 1. (Not Rideable/Breedable)
 Drops: Raw Coelacanth
 Spawns in: Water
 
