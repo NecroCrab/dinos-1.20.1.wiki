@@ -60,6 +60,11 @@ The various blocks and items will spawn naturally or drop from entities when kil
 - Raw Megapiranha: Drops from wild Megapiranhas, used to breed Megalania. Can be cooked into Cooked Megapiranha.
 - Cooked Megapiranha: Cod + 50% chance of haste status effect for 30 seconds once consumed.
 - Fish Buckets: Coelacanth and Megapiranha can be bucketed for your convenience.
+### Blocks
+- Silt: Spawns naturally around the overworld and underground in clusters. Affected by Gravity like Sand/Gravel
+- Fossils: Found in standard and Deepslate variants at a similar frequency to Diamonds, but at any height level. There should be a maximum of 4 fossils in any given world chunk.
+- Extractor: Crafted from planks, a brush, grindstone, and spyglass. This is a functional block that is used to process Silt, and Fossils. Interact with the Extractor with the item in your main hand to process the block and see what's inside.
+- Trilobite Fossil: A small slab of rock, displaying fossilised Trilobites within.
 
 ## - How to Breed Dinos / Have them lay eggs
 
