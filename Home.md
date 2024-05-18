@@ -71,7 +71,7 @@ The various blocks and items will spawn naturally or drop from entities when kil
 
 ## - How to Breed Dinos / Have them lay eggs
 
-Every Dino (entities/mobs) should have a preferred method of breeding, and you require a minimum of two of the same dinos to succeed. Some will prefer snacks to get them in the mood, others will have specific conditions. Some Dinos will lay eggs in a nesting area, some will produce live young.
+Every Dino (entities/mobs) should have a preferred method of breeding, and you require a minimum of two of the same dinos to succeed. Some will prefer snacks to get them in the mood, others will have specific conditions. Some Dinos will lay eggs in a nesting area, others may produce live young.
 
 - Dodo - Feed Wheat, lays on Dirt Blocks
 - Compy - Feed Raw Primal Meat, lays on Dirt Blocks
