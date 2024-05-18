@@ -5,7 +5,7 @@
 The Mod entities can generate naturally within the Overworld Biomes and have various stats. Most mobs are categorised as Animals, so be mindful of the more aggressive carnivores around your farms, villages and Golems.
 Entities spawn in specific biomes or climates as follows:
 
-- **Dodo** - HP 12, Speed 0.2, Armor 0, Knockback 0, Damage 0. (Not Rideable/Breedable)
+**Dodo** - HP 12, Speed 0.2, Armor 0, Knockback 0, Damage 0. (Not Rideable/Breedable)
 * Drops: Raw Primal Meat, Feathers
 * Spawns in: Plains, Badlands, Beach, Desert, Savanna, Sparse Jungle, River
 
@@ -13,7 +13,7 @@ Entities spawn in specific biomes or climates as follows:
 * Drops: Raw Primal Meat, Leather
 * Spawns in: Badlands, Beach, Desert, Savanna, Forests, Jungle, River
 
-- **Dimorph **- HP 12, Speed 0.2, Armor 0, Knockback 0.3, Damage 4. (Not Rideable/Breedable)
+- **Dimorph**- HP 12, Speed 0.2, Armor 0, Knockback 0.3, Damage 4. (Not Rideable/Breedable)
 * Drops: Raw Primal Meat, Leather
 * Spawns in: Badlands, Beach, Desert, Savanna, Forests, Jungle, River
 
