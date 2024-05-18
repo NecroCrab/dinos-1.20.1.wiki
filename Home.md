@@ -5,58 +5,49 @@
 The Mod entities can generate naturally within the Overworld Biomes and have various stats. Most mobs are categorised as Animals, so be mindful of the more aggressive carnivores around your farms, villages and Golems.
 Entities spawn in specific biomes or climates as follows:
 
-- Dodo - HP 12, Speed 0.2, Armor 0, Knockback 0, Damage 0. (Not Rideable/Breedable)
-* **Drops:** Raw Primal Meat, Feathers
-* **Spawns in:** Plains, Badlands, Beach, Desert, Savanna, Sparse Jungle, River
+- **Dodo** - HP 12, Speed 0.2, Armor 0, Knockback 0, Damage 0. (Not Rideable/Breedable)
+* Drops: Raw Primal Meat, Feathers
+* Spawns in: Plains, Badlands, Beach, Desert, Savanna, Sparse Jungle, River
 
-- Compy - HP 12, Speed 0.3, Armor 0, Knockback 0.5, Damage 2. (Not Rideable/Breedable)
+- **Compy** - HP 12, Speed 0.3, Armor 0, Knockback 0.5, Damage 2. (Not Rideable/Breedable)
+* Drops: Raw Primal Meat, Leather
+* Spawns in: Badlands, Beach, Desert, Savanna, Forests, Jungle, River
 
-Drops: Raw Primal Meat, Leather
-Spawns in: Badlands, Beach, Desert, Savanna, Forests, Jungle, River
+- **Dimorph **- HP 12, Speed 0.2, Armor 0, Knockback 0.3, Damage 4. (Not Rideable/Breedable)
+* Drops: Raw Primal Meat, Leather
+* Spawns in: Badlands, Beach, Desert, Savanna, Forests, Jungle, River
 
-- Dimorph - HP 12, Speed 0.2, Armor 0, Knockback 0.3, Damage 4. (Not Rideable/Breedable)
+- **Trilobite** - HP 8, Speed 0.15, Armor 3, Knockback 0, Damage 1. (Not Rideable/Breedable)
+* Drops: Raw Primal Meat
+* Spawns in: Beach, River, and Oceans by Water's Edge
 
-Drops: Raw Primal Meat, Leather
-Spawns in: Badlands, Beach, Desert, Savanna, Forests, Jungle, River
+- **Ankylo** - HP 60, Speed 0.2, Armor 8, Knockback 8, Damage 10. (Rideable/Breedable)
+* Drops: Raw Primal Meat, Leather
+* Spawns in: Plains, Badlands, Beach, Desert, Savanna, Forests, Sparse Jungle, River
 
-- Trilobite - HP 8, Speed 0.15, Armor 3, Knockback 0, Damage 1. (Not Rideable/Breedable)
-Drops: Raw Primal Meat
-Spawns in: Beach, River, and Oceans by Water's Edge
+- **Cerato** - HP 40, Speed 0.3, Armor 2, Knockback 2, Damage 6. (Rideable/Breedable)
+* Drops: Raw Primal Meat, Leather
+* Spawns in: Badlands, Beach, Desert, Savanna, River
 
-- Ankylo - HP 60, Speed 0.2, Armor 8, Knockback 8, Damage 10. (Rideable/Breedable)
+- **Megalania** - HP 50, Speed 0.2, Armor 2, Knockback 1, Damage 4, applies wither. (Rideable/Breedable)
+* Drops: Raw Primal Meat, Leather
+* Spawns in: Swamps, Jungles, Dark Forest, Lush Cave, Dripstone Cave, River
 
-Drops: Raw Primal Meat, Leather
-Spawns in: Plains, Badlands, Beach, Desert, Savanna, Forests, Sparse Jungle, River
+- **Bronto **- HP 100, Speed 0.15, Armor 5, Knockback 8, Damage 12. (Rideable/Breedable)
+* Drops: Raw Primal Meat, Leather
+* Spawns in: Plains, Badlands, Savanna, Swamp, Forests, Old Growths, Taiga, Cherry
 
-- Cerato - HP 40, Speed 0.3, Armor 2, Knockback 2, Damage 6. (Rideable/Breedable)
+- **Trex **- HP 80, Speed 0.3, Armor 5, Knockback 6, Damage 10. (Rideable/Breedable)
+* Drops: Raw Primal Meat, Leather
+* Spawns in: Badlands, Beach, Desert, Savanna, River
 
-Drops: Raw Primal Meat, Leather
-Spawns in: Badlands, Beach, Desert, Savanna, River
+- **Piranha **- HP 12, Speed 1.5, Armor 0, Knockback 0, Damage 2. (Not Rideable/Breedable)
+* Drops: Raw Megapiranha
+* Spawns in: Freshwater
 
-- Megalania - HP 50, Speed 0.2, Armor 2, Knockback 1, Damage 4, applies wither. (Rideable/Breedable)
-
-Drops: Raw Primal Meat, Leather
-Spawns in: Swamps, Jungles, Dark Forest, Lush Cave, Dripstone Cave, River
-
-- Bronto - HP 100, Speed 0.15, Armor 5, Knockback 8, Damage 12. (Rideable/Breedable)
-
-Drops: Raw Primal Meat, Leather
-Spawns in: Plains, Badlands, Savanna, Swamp, Forests, Old Growths, Taiga, Cherry
-
-- Trex - HP 80, Speed 0.3, Armor 5, Knockback 6, Damage 10. (Rideable/Breedable)
-
-Drops: Raw Primal Meat, Leather
-Spawns in: Badlands, Beach, Desert, Savanna, River
-
-- Piranha - HP 12, Speed 1.5, Armor 0, Knockback 0, Damage 2. (Not Rideable/Breedable)
-
-Drops: Raw Megapiranha
-Spawns in: Freshwater
-
-- Coel - HP 8, Speed 0.45, Armor 0, Knockback 0, Damage 1. (Not Rideable/Breedable)
-
-Drops: Raw Coelacanth
-Spawns in: Water
+- **Coel **- HP 8, Speed 0.45, Armor 0, Knockback 0, Damage 1. (Not Rideable/Breedable)
+* Drops: Raw Coelacanth
+* Spawns in: Water
 
 ## - How to obtain Items/Blocks
 
