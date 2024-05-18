@@ -5,47 +5,47 @@
 The Mod entities can generate naturally within the Overworld Biomes and have various stats. Most mobs are categorised as Animals, so be mindful of the more aggressive carnivores around your farms, villages and Golems.
 Entities spawn in specific biomes or climates as follows:
 
-Dodo - HP 12, Speed 0.2, Armor 0, Knockback 0, Damage 0. (Not Rideable/Breedable)
+- Dodo - HP 12, Speed 0.2, Armor 0, Knockback 0, Damage 0. (Not Rideable/Breedable)
 Drops: Raw Primal Meat, Feathers
 Spawns in: Plains, Badlands, Beach, Desert, Savanna, Sparse Jungle, River
 
-Compy - HP 12, Speed 0.3, Armor 0, Knockback 0.5, Damage 2. (Not Rideable/Breedable)
+- Compy - HP 12, Speed 0.3, Armor 0, Knockback 0.5, Damage 2. (Not Rideable/Breedable)
 Drops: Raw Primal Meat, Leather
 Spawns in: Badlands, Beach, Desert, Savanna, Forests, Jungle, River
 
-Dimorph - HP 12, Speed 0.2, Armor 0, Knockback 0.3, Damage 4. (Not Rideable/Breedable)
+- Dimorph - HP 12, Speed 0.2, Armor 0, Knockback 0.3, Damage 4. (Not Rideable/Breedable)
 Drops: Raw Primal Meat, Leather
 Spawns in: Badlands, Beach, Desert, Savanna, Forests, Jungle, River
 
-Trilobite - HP 8, Speed 0.15, Armor 3, Knockback 0, Damage 1. (Not Rideable/Breedable)
+- Trilobite - HP 8, Speed 0.15, Armor 3, Knockback 0, Damage 1. (Not Rideable/Breedable)
 Drops: Raw Primal Meat
 Spawns in: Beach, River, and Oceans by Water's Edge
 
-Ankylo - HP 60, Speed 0.2, Armor 8, Knockback 8, Damage 10. (Rideable/Breedable)
+- Ankylo - HP 60, Speed 0.2, Armor 8, Knockback 8, Damage 10. (Rideable/Breedable)
 Drops: Raw Primal Meat, Leather
 Spawns in: Plains, Badlands, Beach, Desert, Savanna, Forests, Sparse Jungle, River
 
-Cerato - HP 40, Speed 0.3, Armor 2, Knockback 2, Damage 6. (Rideable/Breedable)
+- Cerato - HP 40, Speed 0.3, Armor 2, Knockback 2, Damage 6. (Rideable/Breedable)
 Drops: Raw Primal Meat, Leather
 Spawns in: Badlands, Beach, Desert, Savanna, River
 
-Megalania - HP 50, Speed 0.2, Armor 2, Knockback 1, Damage 4, applies wither. (Rideable/Breedable)
+- Megalania - HP 50, Speed 0.2, Armor 2, Knockback 1, Damage 4, applies wither. (Rideable/Breedable)
 Drops: Raw Primal Meat, Leather
 Spawns in: Swamps, Jungles, Dark Forest, Lush Cave, Dripstone Cave, River
 
-Bronto - HP 100, Speed 0.15, Armor 5, Knockback 8, Damage 12. (Rideable/Breedable)
+- Bronto - HP 100, Speed 0.15, Armor 5, Knockback 8, Damage 12. (Rideable/Breedable)
 Drops: Raw Primal Meat, Leather
 Spawns in: Plains, Badlands, Savanna, Swamp, Forests, Old Growths, Taiga, Cherry
 
-Trex - HP 80, Speed 0.3, Armor 5, Knockback 6, Damage 10. (Rideable/Breedable)
+- Trex - HP 80, Speed 0.3, Armor 5, Knockback 6, Damage 10. (Rideable/Breedable)
 Drops: Raw Primal Meat, Leather
 Spawns in: Badlands, Beach, Desert, Savanna, River
 
-Piranha - HP 12, Speed 1.5, Armor 0, Knockback 0, Damage 2. (Not Rideable/Breedable)
+- Piranha - HP 12, Speed 1.5, Armor 0, Knockback 0, Damage 2. (Not Rideable/Breedable)
 Drops: Raw Megapiranha
 Spawns in: Freshwater
 
-Coel - HP 8, Speed 0.45, Armor 0, Knockback 0, Damage 1. (Not Rideable/Breedable)
+- Coel - HP 8, Speed 0.45, Armor 0, Knockback 0, Damage 1. (Not Rideable/Breedable)
 Drops: Raw Coelacanth
 Spawns in: Water
 
