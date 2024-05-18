@@ -1,6 +1,7 @@
 Welcome to the Prehistoric Dinosaurs wiki!
 
 - How to find Dinos
+
 The Mod entities can generate naturally within the Overworld Biomes and have various stats. Most mobs are categorised as Animals, so be mindful of the more aggressive carnivores around your farms, villages and Golems.
 Entities spawn in specific biomes or climates as follows:
 
@@ -49,7 +50,9 @@ Drops: Raw Coelacanth
 Spawns in: Water
 
 - How to obtain Items/Blocks
+
 The various blocks and items will spawn naturally or drop from entities when killed.
+
 - Raw Primal Meat: Drops from most Dinos, feed to dinos to heal/breed. Can be cooked into Cooked Primal Meat.
 - Cooked Primal Meat: Beef + 50% chance of strength status effect for 30 seconds once consumed.
 - Raw Coel: Drops from wild Coelacanth, used to breed Trilobites. Can be cooked into Cooked Coelacanth.
@@ -59,7 +62,9 @@ The various blocks and items will spawn naturally or drop from entities when kil
 - Fish Buckets: Coelacanth and Megapiranha can be bucketed for your convenience.
 
 - How to Breed Dinos / Have them lay eggs
+
 Every Dino (entities/mobs) should have a preferred method of breeding, and you require a minimum of two of the same dinos to succeed. Some will prefer snacks to get them in the mood, others will have specific conditions. Some Dinos will lay eggs in a nesting area, some will produce live young.
+
 - Dodo - Feed Wheat, lays on Dirt Blocks
 - Compy - Feed Raw Primal Meat, lays on Dirt Blocks
 - Dimorph - Feed Raw Primal Meat, lays on Leaves Blocks
