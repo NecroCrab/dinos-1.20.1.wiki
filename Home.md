@@ -13,7 +13,7 @@ Entities spawn in specific biomes or climates as follows:
 * Drops: Raw Primal Meat, Leather
 * Spawns in: Badlands, Beach, Desert, Savanna, Forests, Jungle, River
 
-**Dimorph**- HP 12, Speed 0.2, Armor 0, Knockback 0.3, Damage 4. (Not Rideable/Breedable)
+**Dimorph** - HP 12, Speed 0.2, Armor 0, Knockback 0.3, Damage 4. (Not Rideable/Breedable)
 * Drops: Raw Primal Meat, Leather
 * Spawns in: Badlands, Beach, Desert, Savanna, Forests, Jungle, River
 
@@ -33,19 +33,19 @@ Entities spawn in specific biomes or climates as follows:
 * Drops: Raw Primal Meat, Leather
 * Spawns in: Swamps, Jungles, Dark Forest, Lush Cave, Dripstone Cave, River
 
-**Bronto **- HP 100, Speed 0.15, Armor 5, Knockback 8, Damage 12. (Rideable/Breedable)
+**Bronto** - HP 100, Speed 0.15, Armor 5, Knockback 8, Damage 12. (Rideable/Breedable)
 * Drops: Raw Primal Meat, Leather
 * Spawns in: Plains, Badlands, Savanna, Swamp, Forests, Old Growths, Taiga, Cherry
 
-**Trex **- HP 80, Speed 0.3, Armor 5, Knockback 6, Damage 10. (Rideable/Breedable)
+**Trex** - HP 80, Speed 0.3, Armor 5, Knockback 6, Damage 10. (Rideable/Breedable)
 * Drops: Raw Primal Meat, Leather
 * Spawns in: Badlands, Beach, Desert, Savanna, River
 
-**Piranha **- HP 12, Speed 1.5, Armor 0, Knockback 0, Damage 2. (Not Rideable/Breedable)
+**Piranha** - HP 12, Speed 1.5, Armor 0, Knockback 0, Damage 2. (Not Rideable/Breedable)
 * Drops: Raw Megapiranha
 * Spawns in: Freshwater
 
-**Coel **- HP 8, Speed 0.45, Armor 0, Knockback 0, Damage 1. (Not Rideable/Breedable)
+**Coel** - HP 8, Speed 0.45, Armor 0, Knockback 0, Damage 1. (Not Rideable/Breedable)
 * Drops: Raw Coelacanth
 * Spawns in: Water
 
