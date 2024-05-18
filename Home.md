@@ -1,6 +1,6 @@
-Welcome to the Prehistoric Dinosaurs wiki!
+# Welcome to the Prehistoric Dinosaurs wiki!
 
-- How to find Dinos
+## - How to find Dinos
 
 The Mod entities can generate naturally within the Overworld Biomes and have various stats. Most mobs are categorised as Animals, so be mindful of the more aggressive carnivores around your farms, villages and Golems.
 Entities spawn in specific biomes or climates as follows:
@@ -49,7 +49,7 @@ Coel - HP 8, Speed 0.45, Armor 0, Knockback 0, Damage 1. (Not Rideable/Breedable
 Drops: Raw Coelacanth
 Spawns in: Water
 
-- How to obtain Items/Blocks
+## - How to obtain Items/Blocks
 
 The various blocks and items will spawn naturally or drop from entities when killed.
 
@@ -61,7 +61,7 @@ The various blocks and items will spawn naturally or drop from entities when kil
 - Cooked Megapiranha: Cod + 50% chance of haste status effect for 30 seconds once consumed.
 - Fish Buckets: Coelacanth and Megapiranha can be bucketed for your convenience.
 
-- How to Breed Dinos / Have them lay eggs
+## - How to Breed Dinos / Have them lay eggs
 
 Every Dino (entities/mobs) should have a preferred method of breeding, and you require a minimum of two of the same dinos to succeed. Some will prefer snacks to get them in the mood, others will have specific conditions. Some Dinos will lay eggs in a nesting area, some will produce live young.
 
