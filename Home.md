@@ -53,6 +53,7 @@ Entities spawn in specific biomes or climates as follows:
 
 The various blocks and items will spawn naturally or drop from entities when killed.
 
+### Items
 - Raw Primal Meat: Drops from most Dinos, feed to dinos to heal/breed. Can be cooked into Cooked Primal Meat.
 - Cooked Primal Meat: Beef + 50% chance of strength status effect for 30 seconds once consumed.
 - Raw Coel: Drops from wild Coelacanth, used to breed Trilobites. Can be cooked into Cooked Coelacanth.
@@ -64,7 +65,9 @@ The various blocks and items will spawn naturally or drop from entities when kil
 - Silt: Spawns naturally around the overworld and underground in clusters. Affected by Gravity like Sand/Gravel
 - Fossils: Found in standard and Deepslate variants at a similar frequency to Diamonds, but at any height level. There should be a maximum of 4 fossils in any given world chunk.
 - Extractor: Crafted from planks, a brush, grindstone, and spyglass. This is a functional block that is used to process Silt, and Fossils. Interact with the Extractor with the item in your main hand to process the block and see what's inside.
+### Decor
 - Trilobite Fossil: A small slab of rock, displaying fossilised Trilobites within.
+- More to come
 
 ## - How to Breed Dinos / Have them lay eggs
 
