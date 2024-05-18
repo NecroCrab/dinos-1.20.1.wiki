@@ -6,8 +6,8 @@ The Mod entities can generate naturally within the Overworld Biomes and have var
 Entities spawn in specific biomes or climates as follows:
 
 - Dodo - HP 12, Speed 0.2, Armor 0, Knockback 0, Damage 0. (Not Rideable/Breedable)
-**Drops:** Raw Primal Meat, Feathers
-**Spawns in:** Plains, Badlands, Beach, Desert, Savanna, Sparse Jungle, River
+ - **Drops:** Raw Primal Meat, Feathers
+ - **Spawns in:** Plains, Badlands, Beach, Desert, Savanna, Sparse Jungle, River
 
 - Compy - HP 12, Speed 0.3, Armor 0, Knockback 0.5, Damage 2. (Not Rideable/Breedable)
 
