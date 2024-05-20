@@ -33,6 +33,10 @@ Entities spawn in specific biomes or climates as follows:
 * Drops: Raw Primal Meat, Leather
 * Spawns in: Swamps, Jungles, Dark Forest, Lush Cave, Dripstone Cave, River
 
+**Meganeura(Coming Soon)** - HP ??, Speed ??, Armor ??, Knockback ??, Damage ??, applies poison. (Not Rideable/Breedable)
+* Drops: Raw Primal Meat, Slime Ball
+* Spawns in: Swamps, Jungles, Forests, Lush Cave, River
+
 **Bronto** - HP 100, Speed 0.15, Armor 5, Knockback 8, Damage 12. (Rideable/Breedable)
 * Drops: Raw Primal Meat, Leather
 * Spawns in: Plains, Badlands, Savanna, Swamp, Forests, Old Growths, Taiga, Cherry
@@ -65,6 +69,7 @@ The various blocks and items will spawn naturally or drop from entities when kil
 - Silt: Spawns naturally around the overworld and underground in clusters. Affected by Gravity like Sand/Gravel
 - Fossils: Found in standard and Deepslate variants at a similar frequency to Diamonds, but at any height level. There should be a maximum of 4 fossils in any given world chunk.
 - Extractor: Crafted from planks, a brush, grindstone, and spyglass. This is a functional block that is used to process Silt, and Fossils. Interact with the Extractor with the item in your main hand to process the block and see what's inside.
+- Meganeura Hive(Coming Soon): Generates in ?trees?, holds 5 dragonflies. Shear off slime clumps, or extract lingering potion bottles.
 ### Decor
 - Trilobite Fossil: A small slab of rock, displaying fossilised Trilobites within.
 - More to come
@@ -82,5 +87,6 @@ Every Dino (entities/mobs) should have a preferred method of breeding, and you r
 - Megalania - Feed Raw Piranha, Lays on Dirt Blocks
 - Bronto - Feed Hay Bales, lays on Dirt Blocks
 - Trex - Feed Raw Primal Meat, lays on Dirt Blocks
+- Meganeura- Feed Raw Primal Meat, lays on Leaves Blocks
 - Megapiranha - Feed Raw Primal Meat, lays in 2-high submerged water
 - Coelacanth - Feed Any seeds, lays in 2-high submerged water
