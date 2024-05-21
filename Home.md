@@ -29,7 +29,7 @@ Entities spawn in specific biomes or climates as follows:
 * Drops: Raw Primal Meat, Leather
 * Spawns in: Badlands, Beach, Desert, Savanna, River
 
-**Megalania** - HP 50, Speed 0.2, Armor 2, Knockback 1, Damage 4, applies wither. (Rideable/Breedable)
+**Megalania(Coming Soon)** - HP 50, Speed 0.2, Armor 2, Knockback 1, Damage 4, applies wither. (Rideable/Breedable)
 * Drops: Raw Primal Meat, Leather
 * Spawns in: Swamps, Jungles, Dark Forest, Lush Cave, Dripstone Cave, River
 
@@ -37,7 +37,7 @@ Entities spawn in specific biomes or climates as follows:
 * Drops: Raw Primal Meat, Slime Ball
 * Spawns in: Swamps, Jungles, Forests, Lush Cave, River
 
-**Bronto** - HP 100, Speed 0.15, Armor 5, Knockback 8, Damage 12. (Rideable/Breedable)
+**Bronto(Coming Soon)** - HP 100, Speed 0.15, Armor 5, Knockback 8, Damage 12. (Rideable/Breedable)
 * Drops: Raw Primal Meat, Leather
 * Spawns in: Plains, Badlands, Savanna, Swamp, Forests, Old Growths, Taiga, Cherry
 
@@ -65,12 +65,12 @@ The various blocks and items will spawn naturally or drop from entities when kil
 - Raw Megapiranha: Drops from wild Megapiranhas, used to breed Megalania. Can be cooked into Cooked Megapiranha.
 - Cooked Megapiranha: Cod + 50% chance of haste status effect for 30 seconds once consumed.
 - Fish Buckets: Coelacanth and Megapiranha can be bucketed for your convenience.
-### Blocks
+### Blocks(Coming Soon)
 - Silt: Spawns naturally around the overworld and underground in clusters. Affected by Gravity like Sand/Gravel
 - Fossils: Found in standard and Deepslate variants at a similar frequency to Diamonds, but at any height level. There should be a maximum of 4 fossils in any given world chunk.
 - Extractor: Crafted from planks, a brush, grindstone, and spyglass. This is a functional block that is used to process Silt, and Fossils. Interact with the Extractor with the item in your main hand to process the block and see what's inside.
-- Meganeura Hive(Coming Soon): Generates in ?trees?, holds 5 dragonflies. Shear off slime clumps, or extract lingering potion bottles.
-### Decor
+- Meganeura Hive: Generates in ?trees?, holds 5 dragonflies. Shear off slime clumps, or extract lingering potion bottles.
+### Decor(Coming Soon)
 - Trilobite Fossil: A small slab of rock, displaying fossilised Trilobites within.
 - More to come
 
