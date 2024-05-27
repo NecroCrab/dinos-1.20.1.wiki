@@ -29,6 +29,10 @@ Entities spawn in specific biomes or climates as follows:
 * Drops: Raw Primal Meat, Leather
 * Spawns in: Badlands, Beach, Desert, Savanna, River
 
+**Trike(Coming Soon)** - HP 60, Speed 0.2, Armor 4, Knockback 8, Damage 14. (Rideable/Breedable)
+* Drops: Raw Primal Meat, Leather
+* Spawns in: Plains, Badlands, Savanna, Swamp, Forests, Old Growths, Taiga, Cherry
+
 **Megalania(Coming Soon)** - HP 50, Speed 0.2, Armor 2, Knockback 1, Damage 4, applies wither. (Rideable/Breedable)
 * Drops: Raw Primal Meat, Leather
 * Spawns in: Swamps, Jungles, Dark Forest, Lush Cave, Dripstone Cave, River
@@ -83,6 +87,7 @@ Every Dino (entities/mobs) should have a preferred method of breeding, and you r
 - Dimorph - Feed Raw Primal Meat, lays on Leaves Blocks
 - Trilobite - Feed Raw Coelacanth, lays on Sand Blocks
 - Ankylo - Feed Melon, Pumpkin, SweetBerries, lays on Dirt Blocks
+- Trike - Feed Melon, Pumpkin, SweetBerries, lays on Dirt Blocks
 - Cerato - Feed Raw Primal Meat, lays on Dirt Blocks
 - Megalania - Feed Raw Piranha, Lays on Dirt Blocks
 - Bronto - Feed Hay Bales, lays on Dirt Blocks
