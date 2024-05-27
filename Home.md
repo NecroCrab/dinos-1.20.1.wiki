@@ -76,6 +76,10 @@ The various blocks and items will spawn naturally or drop from entities when kil
 - Meganeura Hive: Generates in ?trees?, holds 5 dragonflies. Shear off slime clumps, or extract lingering potion bottles.
 ### Decor(Coming Soon)
 - Trilobite Fossil: A small slab of rock, displaying fossilised Trilobites within.
+- Fern Fossil: A piece of fossilised vegetation from prehistoric ages.
+- Amber Fossil: An insect incased in amber.
+- Trex Skull Fossil: The remains of a Tyrannosaurus skull, preserved in time.
+- Raptor Talon: The main weapon of Raptorid predators, one of these was attached to each foot for wounding and holding prey.
 - More to come
 
 ## - How to Breed Dinos / Have them lay eggs
