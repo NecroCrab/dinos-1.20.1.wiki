@@ -57,6 +57,10 @@ Entities spawn in specific biomes or climates as follows:
 * Drops: Raw Coelacanth
 * Spawns in: Water
 
+**Mosasaur(Coming Soon)** - HP 90, Speed 1.5, Armor 4, Knockback 4, Damage 16. (Rideable/Breedable)
+* Drops: Raw Primal Meat, Leather
+* Spawns in: Oceans
+
 ## - How to obtain Items/Blocks
 
 The various blocks and items will spawn naturally or drop from entities when killed.
@@ -99,3 +103,4 @@ Every Dino (entities/mobs) should have a preferred method of breeding, and you r
 - Meganeura- Feed Raw Primal Meat, lays on Leaves Blocks
 - Megapiranha - Feed Raw Primal Meat, lays in 2-high submerged water
 - Coelacanth - Feed Any seeds, lays in 2-high submerged water
+- Mosasaur - Feed Raw Primal Meat, gives birth to live young
