@@ -81,8 +81,9 @@ The various blocks and items will spawn naturally or drop from entities when kil
 ### Decor(Coming Soon)
 - Trilobite Fossil: A small slab of rock, displaying fossilised Trilobites within.
 - Fern Fossil: A piece of fossilised vegetation from prehistoric ages.
-- Amber Fossil: An insect incased in amber.
-- Trex Skull Fossil: The remains of a Tyrannosaurus skull, preserved in time.
+- Amber Fossil: An insect encased in amber.
+- Trex Skull Fossil: The remains of a Tyrannosaurus skull.
+- Triceratops Skull Fossil: The remains of a Triceratops skull.
 - Raptor Talon: The main weapon of Raptorid predators, one of these was attached to each foot for wounding and holding prey.
 - More to come
 
